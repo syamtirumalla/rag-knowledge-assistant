@@ -14,7 +14,7 @@ def test_app_boots_cleanly_offline(monkeypatch):
 
     assert not at.exception
     assert any("<b>5</b>" in m.value for m in at.sidebar.markdown)
-    assert any(m.value == "1" for m in at.sidebar.metric)
+    assert any("<b>1</b>" in m.value for m in at.sidebar.markdown)
 
 
 def test_app_renders_missing_api_key_notice(monkeypatch):
